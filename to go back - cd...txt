@@ -1,0 +1,190 @@
+to open vs code from cmd :
+code .
+ctrl+l = to clear the  vs code terminal
+ctrl+c = to stop process
+1. to go back - cd..
+2. to enter in a folder - cd foldername
+3. to change the directory - E:
+
+
+Commands To create App using Vite:
+
+1.npm create vite@latest
+
+2.ok for proceed (press Y / N )
+
+3.Project Name : .....
+
+4.select the framework : react
+
+5. select the javascript
+
+6. cd appname
+
+7. To install the packages :
+
+   npm install
+
+8. to run the react Application using vite : 
+
+   npm run dev
+
+  a) to run the react Application using NPX :
+
+     npm start
+ 
+
+
+9. project
+
+10.install
+
+a) react-router-dom
+
+b) npm i install react-bootstrap
+
+c) npm i bootstrap
+
+https://www.freecodecamp.org/news/top-javascript-concepts-to-know-before-learning-react/
+
+
+
+NPX
+
+1) npx create-react-app appname
+
+2) npm install react-marquee-line (For Marquee )
+
+
+
+rafce for boilr plate
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+1. first create folder and open it vs code
+2. terminal :  npm create vite@latest
+3. Project Name :
+4. Package Name :
+5.react
+6. javascript
+7. cd (foldername)
+8. npm i
+9. npm run dev
+App.jsx
+import Home from './Components/Home/Home'
+
+datatable
+install axios
+react-data-table-component
+
+
+
+function App() {
+return(
+<>
+<Home/>
+</>
+)
+
+}
+npm install react-router-dom - router install
+
+folder_structure
+
+src-assets-images
+
+src-Components-HomeComponents-About-Announcement-Banner
+
+src-ShareModules-Header-Footer
+
+Header-Header.jsx
+
+Footer-Footer.jsx
+
+
+
+
+
+Install Tailwind
+npm install tailwindcss @tailwindcss/vite
+
+go to vite.config.js
+
+import { defineConfig } from 'vite'
+import react from '@vitejs/plugin-react'
+import tailwindcss from '@tailwindcss/vite'
+
+
+// https://vite.dev/config/
+export default defineConfig({
+  plugins: [react(), tailwindcss()],
+})
+
+
+index.css
+
+@import "tailwindcss";
+
+
+
+
+Install shadcn
+
+vite.config.js
+
+import { defineConfig } from 'vite'
+import react from '@vitejs/plugin-react'
+import path from "path"; 
+import tailwindcss from '@tailwindcss/vite'
+
+
+// https://vite.dev/config/
+export default defineConfig({
+  plugins: [react(), tailwindcss()],
+  resolve: {
+    alias: {
+      "@": path.resolve(__dirname, "./src"),
+    },
+ },
+})
+
+
+create a file jsconfig.json
+ go to this file paste it
+
+{
+    "references": [],
+    "compilerOptions": {
+        "baseUrl": ".",
+        "paths": {
+            "@/*": [
+                "./src/*"
+            ]
+        }
+    }
+}
+
+install this
+npx shadcn-vue@latest init
+
+
+
+
+
